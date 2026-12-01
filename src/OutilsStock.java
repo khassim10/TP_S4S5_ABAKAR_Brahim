@@ -51,7 +51,7 @@ public class OutilsStock {
             System.out.printf("Produit trouvé -> %s : %.2f XOF, Stock : %d\n", produits[idx], prix[idx], quantites[idx]);
         } else {
             System.out.println("Produit \"" + nom + "\" non trouvé.");
-            
+
         }
     }
     public static void main(String[] args) {
